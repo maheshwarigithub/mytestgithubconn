@@ -26,7 +26,7 @@
 		<PackageReference Include="BRZ365.OCI.UmeIntegration.Messaging" Version="1.4.1" />
 		<PackageReference Include="Dapr.AspNetCore" Version="1.13.1" />
 		<PackageReference Include="Microsoft.ApplicationInsights.Profiler.AspNetCore" Version="2.7.3" />
-		<PackageReference Include="Microsoft.Identity.Web" Version="3.8.3" />
+		<PackageReference Include="Microsoft.Identity.Web" Version="3.16.0" />
 		<PackageReference Include="NSwag.AspNetCore" Version="14.1.0" />
 		<PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.21.2" />
 		<PackageReference Include="BRZ365.OCI.Common.Utilities" Version="1.0.33" />
